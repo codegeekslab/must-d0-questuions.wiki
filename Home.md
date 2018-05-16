@@ -1,1 +1,15 @@
-Welcome to the must-d0-questuions wiki!
+https://www.geeksforgeeks.org/tree-traversals-inorder-preorder-and-postorder/
+https://www.geeksforgeeks.org/write-a-c-program-to-find-the-maximum-depth-or-height-of-a-tree/
+https://www.geeksforgeeks.org/level-order-tree-traversal/
+first find the hieght of the tree and start traversing from n()1 and print only when n is 1 and at one side decrement n.
+
+https://www.geeksforgeeks.org/level-order-tree-traversal/
+https://www.geeksforgeeks.org/print-a-binary-tree-in-vertical-order-set-3-using-level-order-traversal/
+https://www.geeksforgeeks.org/print-binary-tree-vertical-order/
+https://www.geeksforgeeks.org/print-binary-tree-vertical-order-set-2/
+https://www.geeksforgeeks.org/print-nodes-top-view-binary-tree/
+https://www.geeksforgeeks.org/lowest-common-ancestor-in-a-binary-search-tree/
+https://www.youtube.com/watch?v=TIoCCStdiFo
+https://www.youtube.com/watch?v=13m9ZCB8gjw
+https://www.geeksforgeeks.org/lowest-common-ancestor-binary-tree-set-1/
+https://www.geeksforgeeks.org/lowest-common-ancestor-in-a-binary-tree-set-2-using-parent-pointer/
