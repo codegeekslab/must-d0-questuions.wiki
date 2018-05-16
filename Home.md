@@ -24,3 +24,5 @@ https://www.geeksforgeeks.org/find-the-missing-number/
 https://www.geeksforgeeks.org/find-subarray-with-given-sum/ (https://ide.geeksforgeeks.org/HzfJPC)
 https://www.geeksforgeeks.org/segregate-0s-and-1s-in-an-array-by-traversing-array-once/
 https://www.mkyong.com/java/how-to-sort-a-map-in-java/
+https://www.geeksforgeeks.org/sort-array-0s-1s-2s-simple-counting/
+https://www.geeksforgeeks.org/sort-an-array-of-0s-1s-and-2s/
