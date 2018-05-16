@@ -20,3 +20,4 @@ https://www.geeksforgeeks.org/lowest-common-ancestor-in-a-binary-tree-set-2-usin
 
 https://www.geeksforgeeks.org/largest-sum-contiguous-subarray/
 https://www.geeksforgeeks.org/find-the-missing-number/
+https://www.geeksforgeeks.org/find-subarray-with-given-sum/ (https://ide.geeksforgeeks.org/HzfJPC)
