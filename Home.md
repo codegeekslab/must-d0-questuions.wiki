@@ -27,3 +27,5 @@ https://www.mkyong.com/java/how-to-sort-a-map-in-java/
 https://www.geeksforgeeks.org/sort-array-0s-1s-2s-simple-counting/
 https://www.geeksforgeeks.org/sort-an-array-of-0s-1s-and-2s/
 https://www.geeksforgeeks.org/equilibrium-index-of-an-array/
+https://www.geeksforgeeks.org/longest-increasing-subsequence/
+https://www.geeksforgeeks.org/dynamic-programming-set-14-maximum-sum-increasing-subsequence/
